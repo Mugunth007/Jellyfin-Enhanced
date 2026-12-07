@@ -1757,5 +1757,8 @@
     "arr_search_interactive_unsupported": "Interactive search isn't available for a whole series. Open a season or an episode.",
     "arr_search_add_to_named": "Add to {name}",
     "arr_search_filter_placeholder": "Filter releases…",
-    "arr_search_status_last_known": "Last known"
+    "arr_search_status_last_known": "Last known",
+    "reclaimerr_copy_all": "All copies",
+    "reclaimerr_copy_choose": "Choose a copy",
+    "reclaimerr_copy_label": "Remove from"
 }
